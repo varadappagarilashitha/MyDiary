@@ -1,0 +1,14 @@
+# Keep database password configuration private
+src/main/webapp/WEB-INF/configmetadata.xml
+
+# Generated files
+target/
+build/
+
+# Eclipse workspace settings
+.metadata/
+.settings/
+
+# Database backups and logs
+*.sql
+*.log
